@@ -1,0 +1,34 @@
+# Compiled Java & Maven
+backend/target/
+backend/.mvn/wrapper/maven-wrapper.jar
+*.class
+*.jar
+*.war
+*.log
+
+# Node & Vite Frontend
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+npm-debug.log*
+
+# Environment & Local Secrets
+.env
+.env.local
+backend/src/main/resources/application-local.properties
+
+# IDE & OS
+.idea/
+*.iml
+.vscode/
+.DS_Store
+Thumbs.db
+# Additional environment files
+.env.*
+!.env.example
+
+# Build and temporary files
+frontend/coverage/
+*.tmp
+# Uploaded user files
+backend/uploads/
