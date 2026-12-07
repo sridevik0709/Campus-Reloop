@@ -21,6 +21,7 @@ import {
   PanelLeftOpen,
   Receipt,
   Repeat,
+  Settings,
   ShoppingBag,
   Sun,
   UserCircle,
@@ -64,7 +65,8 @@ const SIDEBAR_GROUPS = [
     label: 'Account',
     items: [
       { to: '/notifications', label: 'Notifications', icon: Bell },
-      { to: '/profile', matchPaths: ['/profile', '/settings'], label: 'User profile', icon: UserCircle }
+      { to: '/profile', label: 'User profile', icon: UserCircle },
+      { to: '/settings', label: 'Settings & Admin', icon: Settings }
     ]
   }
 ];

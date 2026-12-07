@@ -1,6 +1,6 @@
 import React, { useEffect, useState } from 'react';
 import { Link, useLocation } from 'react-router-dom';
-import { Bell, LogIn, Moon, Sparkles, Sun } from 'lucide-react';
+import { Bell, LogIn, Moon, Settings, Sparkles, Sun } from 'lucide-react';
 import { api } from '../services/api';
 import { useAuth } from '../context/AuthContext';
 import { useTheme } from '../context/ThemeContext';
@@ -58,6 +58,15 @@ export default function TopUtilityBar() {
       >
         <Bell size={17} aria-hidden="true" />
         {unreadCount > 0 && <span className="utility-badge-dot">{unreadCount > 99 ? '99+' : unreadCount}</span>}
+      </Link>
+
+      <Link
+        to="/settings"
+        className="utility-pill-btn"
+        aria-label="Settings and Admin Controls"
+        title="Settings & Admin Controls"
+      >
+        <Settings size={17} aria-hidden="true" />
       </Link>
 
       {user ? (

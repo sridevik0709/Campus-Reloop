@@ -4,6 +4,7 @@ import { motion } from 'framer-motion';
 import {
   ArrowRight,
   BookOpen,
+  Calculator,
   Code2,
   FlaskConical,
   Gift,
@@ -92,6 +93,10 @@ export default function CampusHeroShowcase({ impact = null, items = [] }) {
             <Link to="/add-resource" className="btn btn-ghost">
               <Gift size={16} color="#4F46E5" aria-hidden="true" />
               <span>List or Donate Resource</span>
+            </Link>
+            <Link to="/calculator" className="btn btn-ghost">
+              <Calculator size={16} color="#0D9488" aria-hidden="true" />
+              <span>Fair Price Calculator</span>
             </Link>
           </div>
 
